@@ -39,9 +39,9 @@ RUN \
         --no-fund \
         --no-update-notifier \
         --omit=dev \
-    && npm audit signatures \
-    && npm_config_build_from_source=true \
-        npm rebuild @serialport/bindings-cpp \
+        --unsafe-perm \
+										  
+    && npm rebuild --build-from-source @serialport/bindings-cpp \
     \
     && npm cache clear --force \
     \
@@ -50,7 +50,7 @@ RUN \
     && apk del --no-cache --purge .build-dependencies \
     && rm -fr \
         /etc/nginx \
-        /opt/.npmrc \
+					 
         /root/.cache \
         /root/.npm \
         /root/.nrpmrc \
