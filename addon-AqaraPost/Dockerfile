@@ -22,7 +22,7 @@ RUN \
     apk add --no-cache --virtual .build-dependencies \
         build-base \
         linux-headers \
-        py3-pip1 \
+        py3-pip \
         python3-dev \
     \
     && apk add --no-cache \
