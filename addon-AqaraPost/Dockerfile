@@ -34,7 +34,7 @@ RUN \
         openssh-client-default \
         patch \
     \
-    && npm ci \
+    && npm install \
         --no-audit \
         --no-fund \
         --no-update-notifier \
